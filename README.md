@@ -51,19 +51,4 @@ If iOS simulator launch fails on your machine, ensure full Xcode is installed an
 - `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
 - `sudo xcodebuild -runFirstLaunch`
 
-## Deliverables
-- Source code repo: this repository
-- README: this file
-- Architecture diagram: `docs/ARCHITECTURE.md`
-- Sequence diagram: `docs/SEQUENCE.md`
-- Engineering standards: `docs/ENGINEERING_STANDARDS.md`
-- Unit tests: `src/tests/*.test.ts` (3 tests)
-- Demo video: record a 3-minute walkthrough and add the link here
 
-## Suggested Demo Script (3 minutes)
-1. Launch app and show nearby events list.
-2. Pull-to-refresh and explain cache source labels.
-3. Open an event, show distance and "Open in Maps" deep link.
-4. Bookmark/unbookmark from list and detail.
-5. Open bookmarks screen and confirm persistence.
-6. Briefly explain offline fallback behavior and background refresh.
