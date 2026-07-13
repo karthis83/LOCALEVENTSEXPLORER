@@ -1,0 +1,102 @@
+[
+   {
+      "id":"event-001",
+      "title":"Toronto Waterfront Morning Run",
+      "locationName":"Harbourfront Centre",
+      "startTime":"2026-07-18T13:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.6387,
+      "longitude":-79.3817,
+      "description":"Join fellow runners for a scenic 5K run along Toronto's waterfront followed by coffee and networking."
+   },
+   {
+      "id":"event-002",
+      "title":"Mississauga Food Truck Festival",
+      "locationName":"Celebration Square",
+      "startTime":"2026-07-19T17:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.5890,
+      "longitude":-79.6441,
+      "description":"Enjoy gourmet food trucks, local vendors, live entertainment, and family-friendly activities."
+   },
+   {
+      "id":"event-003",
+      "title":"Brampton Community Yoga",
+      "locationName":"Chinguacousy Park",
+      "startTime":"2026-07-20T22:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.7301,
+      "longitude":-79.7645,
+      "description":"Relax and recharge with a beginner-friendly outdoor yoga session in the park."
+   },
+   {
+      "id":"event-004",
+      "title":"Tech Meetup: AI & Startups",
+      "locationName":"MaRS Discovery District, Toronto",
+      "startTime":"2026-07-21T23:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.6597,
+      "longitude":-79.3889,
+      "description":"Connect with founders, developers, and AI enthusiasts through talks and networking sessions."
+   },
+   {
+      "id":"event-005",
+      "title":"Downtown Toronto Jazz Evening",
+      "locationName":"Nathan Phillips Square",
+      "startTime":"2026-07-23T00:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.6525,
+      "longitude":-79.3839,
+      "description":"Enjoy an evening of live jazz performances in the heart of downtown Toronto."
+   },
+   {
+      "id":"event-006",
+      "title":"Photography Walk: Port Credit",
+      "locationName":"Port Credit Memorial Park",
+      "startTime":"2026-07-24T14:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.5490,
+      "longitude":-79.5858,
+      "description":"Capture the beauty of Lake Ontario while learning photography techniques from local experts."
+   },
+   {
+      "id":"event-007",
+      "title":"Brampton Farmers Market",
+      "locationName":"Garden Square",
+      "startTime":"2026-07-25T15:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.6866,
+      "longitude":-79.7604,
+      "description":"Shop fresh local produce, handmade goods, and enjoy live community performances."
+   },
+   {
+      "id":"event-008",
+      "title":"Outdoor Movie Night",
+      "locationName":"Mississauga Celebration Square",
+      "startTime":"2026-07-26T01:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1489599510540-41f9dca68f69?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.5890,
+      "longitude":-79.6441,
+      "description":"Bring your lawn chair and enjoy a family-friendly movie under the stars."
+   },
+   {
+      "id":"event-009",
+      "title":"Scarborough Food & Culture Festival",
+      "locationName":"Albert Campbell Square",
+      "startTime":"2026-07-27T18:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.7759,
+      "longitude":-79.2578,
+      "description":"Experience multicultural food, music, and entertainment representing Toronto's diversity."
+   },
+   {
+      "id":"event-010",
+      "title":"High Park Summer Picnic Meetup",
+      "locationName":"High Park, Toronto",
+      "startTime":"2026-07-28T20:00:00.000Z",
+      "imageUrl":"https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+      "latitude":43.6465,
+      "longitude":-79.4637,
+      "description":"Meet local residents for games, food, and a relaxing summer evening in High Park."
+   }
+]
